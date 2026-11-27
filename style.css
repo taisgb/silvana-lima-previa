@@ -259,29 +259,9 @@ p+p {
   margin-top: 30px;
 }
 
-.stats {
-  display: flex;
-  border-top: 1px solid #d6c2a8;
-  max-width: 520px;
-}
 
-.stats>div+div {
-  border-left: 1px solid #d6c2a8;
-  padding-left: 28px;
-}
 
-.stats strong {
-  display: block;
-  font-family: var(--serif);
-  font-weight: 400;
-  line-height: 1.05;
-}
 
-.stats small {
-  display: block;
-  font-size: .78rem;
-  color: var(--muted);
-}
 
 .hero-art {
   position: relative;
@@ -803,13 +783,7 @@ footer p {
     flex-direction: column;
   }
 
-  .stats>div+div {
-    padding-left: 15px;
-  }
 
-  .stats small {
-    font-size: .72rem;
-  }
 
   .hero-art {
     margin: auto;
@@ -1037,19 +1011,8 @@ em {
   font-size: 1.7rem;
 }
 
-.stats {
-  margin-top: 28px;
-  padding-top: 19px;
-  gap: 25px;
-}
 
-.stats strong {
-  font-size: 1.85rem;
-}
 
-.stats small {
-  margin-top: 5px;
-}
 
 .ribbons {
   height: 136px;
@@ -1510,25 +1473,9 @@ em {
     inset: 0 0 18px 14px;
   }
 
-  .stats {
-    grid-row: 6;
-    margin: 0;
-    padding: 15px 0 0;
-    gap: 18px;
-    max-width: none;
-  }
 
-  .stats>div+div {
-    padding-left: 18px;
-  }
 
-  .stats strong {
-    font-size: 1.52rem;
-  }
 
-  .stats small {
-    font-size: .72rem;
-  }
 
   .ribbons {
     height: 92px;
@@ -1737,9 +1684,6 @@ em {
     font-size: 2.7rem;
   }
 
-  .stats strong {
-    font-size: 1.4rem;
-  }
 
   .checks {
     grid-template-columns: 1fr;
