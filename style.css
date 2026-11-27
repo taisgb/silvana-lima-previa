@@ -11,7 +11,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 100px;
+  scroll-padding-top: 72px;
 }
 
 body {
@@ -703,7 +703,7 @@ footer p {
 
 @media(max-width:720px) {
   html {
-    scroll-padding-top: 76px;
+    scroll-padding-top: 100%;
   }
 
   .wrap {
@@ -743,7 +743,7 @@ footer p {
   .nav nav {
     display: none;
     position: absolute;
-    top: 70px;
+    top: 100%;
     left: 0;
     right: 0;
     background: var(--paper);
@@ -931,7 +931,7 @@ em {
 }
 
 .nav {
-  min-height: 78px;
+  min-height: 58px;
   gap: 18px;
 }
 
@@ -944,8 +944,8 @@ em {
 }
 
 .nav-cta {
-  min-height: 42px;
-  padding: 10px 16px;
+  min-height: 38px;
+  padding: 8px 16px;
 }
 
 .brand strong {
@@ -1393,11 +1393,11 @@ em {
   }
 
   .nav {
-    min-height: 68px;
+    min-height: 56px;
   }
 
   .nav nav {
-    top: 68px;
+    top: 100%;
   }
 
   .hero {
@@ -1662,7 +1662,7 @@ em {
     position: absolute;
     left: 0;
     right: 0;
-    top: 68px;
+    top: 100%;
     background: var(--paper);
     padding: 16px 24px;
   }
@@ -1765,4 +1765,15 @@ em {
   .care-grid article:hover {
     translate: none;
   }
+}
+
+/* Cabeçalho compacto, sem alterar a marca no rodapé. */
+.header .brand { gap: 8px; }
+.header .brand-mark { width: 38px; height: 38px; font-size: 25px; }
+.header .brand strong { font-size: 23px; }
+.header .brand small { font-size: 7px; }
+@media (max-width: 760px) {
+  .header .brand-mark { width: 36px; height: 36px; font-size: 23px; }
+  .header .brand strong { font-size: 21px; }
+  html { scroll-padding-top: 68px; }
 }
